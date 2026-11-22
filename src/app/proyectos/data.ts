@@ -89,7 +89,7 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "restauracion",
-    title: "Restauracion",
+    title: "Restauración",
     category: "Comercial",
     cover: "/proyectos/proyecto-c/cover.jpg",
     featured: [
@@ -151,7 +151,7 @@ export const projects: ProjectItem[] = [
     slug: "mep",
     title: "MEP",
     category: "Residencial",
-    cover: "/proyectos/proyecto-d/04.jpg",
+    cover: "/proyectos/proyecto-e/cover.jpg",
     featured: [
       "/proyectos/proyecto-e/01.jpg",
       "/proyectos/proyecto-e/02.jpg",

@@ -1,48 +1,10 @@
-// app/layout.tsx
-import { Montserrat } from "next/font/google";
-import "./globals.css";
-import Navbar from "./components/Navbar";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"], // Regular y Bold
-  variable: "--font-montserrat",
-  display: "swap",
-});
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <html lang="es" className={montserrat.variable}>
-      <head>
-        {/* Google Search Console Verification */}
-        <meta
-          name="google-site-verification"
-          content="e4o1fhgJCysu2DQLONjF4LSsZDTIEFF6VW0mVLT1Jhw"
-        />
-      </head>
-      <body className="min-h-screen flex flex-col font-sans">
-        <Navbar />
-        <main className="flex-grow mt-[72px]">{children}</main>
-        <footer className="bg-gray-100 text-center text-xs py-4 text-gray-600">
-          PU Consulting · San Pedro Garza García, N.L. · ©{" "}
-          {new Date().getFullYear()}
-          <p className="text-gray-600 text-xs">
-            Desarrollado por{" "}
-            <a
-              href="https://agsolutions.dev/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gold hover:underline font-medium"
-            >
-              AG Solution Dev
-            </a>
-          </p>
-        </footer>
-      </body>
-    </html>
-  );
-}
+import type { Metadata } from 'next';
+import './globals.css';
+import Navbar from './components/Navbar';
+import ComponentAnimations from './components/ComponentAnimations';
+import Link from 'next/link';
+import Image from 'next/image';
+export const metadata: Metadata = { metadataBase: new URL('https://www.puconsulting.mx'), title: 'PU Consulting | Dirección técnica externa', description: 'Dirección técnica externa, coordinación y control de proyectos de construcción en Monterrey.' };
+export default function RootLayout({ children }: {
+    children: React.ReactNode;
+}) { return <html lang="es"><head><meta name="google-site-verification" content="e4o1fhgJCysu2DQLONjF4LSsZDTIEFF6VW0mVLT1Jhw"/></head><body><ComponentAnimations /><a className="skip-link" href="#contenido">Saltar al contenido</a><Navbar /><main id="contenido">{children}</main><footer className="site-footer"><div className="shell"><div className="footer-top"><div><Link href="/" className="brand"><Image src="/pu-consulting-logo-nobg.png" width={52} height={52} alt="PU Consulting"/><span>PU Consulting</span></Link><p>Criterio para decidir.<br />Seguimiento para avanzar.</p></div><div><p className="eyebrow">Contacto</p><a href="mailto:ug.puconsulting@gmail.com">ug.puconsulting@gmail.com</a><a href="mailto:jr.puconsulting@gmail.com">jr.puconsulting@gmail.com</a><a href="https://www.linkedin.com/company/p-u-consulting/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><div><p className="eyebrow">Encuéntranos</p><p>Epigmenio García 125,<br />Valle de Vasconcelos.<br />San Pedro Garza García, N.L.</p><a className="text-link" href="https://maps.app.goo.gl/Bi9VavJps7G3F8dD9" target="_blank" rel="noopener noreferrer">Ver ubicación</a></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} PU Consulting</span><span>San Pedro Garza García, N.L.</span><a href="https://agsolutions.dev/" target="_blank" rel="noopener noreferrer">Desarrollado por AG Solution Dev</a></div></div></footer></body></html>; }

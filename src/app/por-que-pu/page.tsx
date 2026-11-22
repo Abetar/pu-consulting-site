@@ -1,30 +1,4 @@
-import type { Metadata } from 'next'
-import SeccionPorQuePU from '../components/por-que-pu/PorQuePu'
-
-export const metadata: Metadata = {
-  title: "¿Por qué PU? | PU Consulting",
-  description:
-    "Descubre qué hace diferente a PU Consulting: metodología 5X, dirección técnica replicable, control financiero y ejecución sin conflictos.",
-  keywords: [
-    "PU Consulting",
-    "diferencial constructivo",
-    "metodología 5X",
-    "control de obra",
-    "dirección técnica replicable",
-    "consultoría estratégica",
-    "gestión constructiva"
-  ],
-  openGraph: {
-    title: "¿Por qué elegir PU Consulting?",
-    description:
-      "Nuestra metodología 5X garantiza claridad operativa, replicabilidad, trazabilidad y eficiencia. Conoce nuestros diferenciales.",
-    url: "https://pu-consulting.com/por-que-pu",
-    siteName: "PU Consulting",
-    locale: "es_MX",
-    type: "website"
-  }
-}
-
-export default function PorQuePUPage() {
-  return <SeccionPorQuePU />
-}
+import { UserCog, HardHat, GraduationCap, FileText, FolderOpen } from 'lucide-react';
+import { PageIntro, Method, CallToAction, SectionHeading } from '../components/SiteSections';
+export const metadata = { title: 'Metodología PU 5X | PU Consulting', description: 'Cinco principios de trabajo para conectar exactitud, ejecución, experiencia compartida, orden y mejora continua.' };
+export default function Page() { return <><PageIntro label="Metodología PU 5X" title={<>Cinco principios.<br /><em>Una dirección común.</em></>} text="La metodología PU 5X organiza la manera de trabajar: claridad desde el inicio, coordinación en campo y aprendizaje en cada entrega."/><section className="method-band"><div className="shell section"><Method full/></div></section><section className="shell section"><SectionHeading label="Modelo operativo" title={<>Personas conectadas.<br />Responsabilidades claras.</>} text="Organizamos el acompañamiento según el alcance y las especialidades de cada proyecto."/><div className="role-grid">{[[UserCog, 'Director Técnico', 'Experiencia directa en campo.'], [GraduationCap, 'Consultor Externo', 'Según la especialidad requerida.'], [HardHat, 'Coordinador Operativo', 'Seguimiento técnico en campo.'], [FileText, 'Administrador Técnico', 'Contratos, costos y entregables.'], [FolderOpen, 'Soporte Documental', 'Trazabilidad y archivo.']].map(([Icon, title, text]) => { const I = Icon as typeof UserCog; return <article key={String(title)}><I size={28} strokeWidth={1.5}/><h3>{String(title)}</h3><p>{String(text)}</p></article>; })}</div></section><CallToAction /></>; }

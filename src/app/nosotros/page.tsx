@@ -1,30 +1,4 @@
-import type { Metadata } from 'next'
-import HomeNosotros from '../components/Nosotros/HomeNosotros'
-
-export const metadata: Metadata = {
-  title: "Quiénes Somos | PU Consulting",
-  description:
-    "Conoce a PU Consulting: firma experta en dirección técnica estratégica que combina experiencia operativa y claridad metodológica para transformar proyectos constructivos.",
-  keywords: [
-    "PU Consulting",
-    "quiénes somos",
-    "equipo técnico",
-    "filosofía operativa",
-    "consultoría en construcción",
-    "dirección técnica",
-    "visión y misión"
-  ],
-  openGraph: {
-    title: "Nuestro equipo | PU Consulting",
-    description:
-      "Especialistas en dirección técnica externa, procesos replicables y ejecución sin sobrecostos. Conoce nuestra visión y experiencia.",
-    url: "https://pu-consulting.com/nosotros",
-    siteName: "PU Consulting",
-    locale: "es_MX",
-    type: "website"
-  }
-}
-
-export default function NosotrosPage() {
-  return <HomeNosotros />
-}
+import Image from 'next/image';
+import { PageIntro, CallToAction } from '../components/SiteSections';
+export const metadata = { title: 'Nosotros | PU Consulting', description: 'Conoce nuestro enfoque de dirección técnica externa, coordinación y acompañamiento en construcción.' };
+export default function Page() { return <><PageIntro label="Nosotros" title={<>Cerca de la obra.<br /><em>Del lado de la claridad.</em></>} text="Somos una firma de consultoría técnica que conecta experiencia operativa, procesos y coordinación para acompañar a quienes hacen posible un proyecto."/><div className="shell wide-photo"><Image src="/proyectos/proyecto-a/cover.jpg" alt="Experiencia en obra civil de PU Consulting" fill priority sizes="100vw"/></div><section className="shell section split"><h2>La inteligencia técnica<br />también <em>se diseña.</em></h2><div className="editorial"><p>Transformamos la experiencia en una forma de trabajo clara, replicable y accesible.</p><p className="muted">Nuestra labor es conectar las decisiones del desarrollador, el contratista, el inversionista y el propietario con lo que sucede en campo. Escuchamos el contexto, definimos prioridades y damos seguimiento con evidencia.</p></div></section><section className="shell page-content"><p className="eyebrow">Lo que nos mueve</p><div className="values-grid">{[['Misión', 'Acompañar la dirección técnica de proyectos con procesos eficientes, tecnología operativa y autonomía estratégica.'], ['Visión', 'Ser una firma de referencia en Monterrey y Latinoamérica, con procesos claros y replicables para los actores de la construcción.'], ['Valores', 'Cercanía con contratistas y propietarios. Colaboración, criterio técnico y profesionalización al servicio de las personas.']].map(([t, d]) => <article key={t}><h3>{t}</h3><p>{d}</p></article>)}</div></section><CallToAction /></>; }
