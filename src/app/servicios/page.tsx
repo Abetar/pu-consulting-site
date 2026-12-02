@@ -1,3 +1,2 @@
-import { PageIntro, ServiceList, CallToAction } from '../components/SiteSections';
-export const metadata = { title: 'Servicios | PU Consulting', description: 'Dirección técnica, control de proyecto, costos, abastecimiento y acompañamiento técnico en construcción.' };
-export default function Page() { return <><PageIntro label="Servicios" title={<>Un apoyo preciso.<br /><em>En la etapa que importa.</em></>} text="Integramos criterio técnico y seguimiento para que cada especialidad avance con un alcance claro. Definimos contigo los servicios que necesita tu proyecto."/><section className="shell page-content"><ServiceList /></section><CallToAction /></>; }
+import { redirect } from 'next/navigation';
+export default function Legacy() { redirect('/trayectoria'); }

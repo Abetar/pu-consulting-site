@@ -1,0 +1,3 @@
+import { PageTitle } from '../components/Archive';
+export const metadata = { title: 'Credenciales', description: 'Perfil profesional de Ulises Gómez, Director General de PU Consulting. Ingeniería de fachadas y ventanería.', alternates: { canonical: '/credenciales' } };
+export default function Credenciales() { return <><PageTitle label="Perfil profesional" title="Credenciales"/><section className="wrap section professional-record"><h2>Ulises Gómez</h2><dl><dt>Cargo</dt><dd>Director General de PU Consulting</dd><dt>Especialidad</dt><dd>Ingeniería de fachadas y ventanería</dd><dt>Despacho propio</dt><dd>PU Consulting · Desde 2019</dd><dt>Ciudad</dt><dd>Monterrey, N.L.</dd></dl></section></>; }

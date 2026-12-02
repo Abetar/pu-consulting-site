@@ -1,0 +1,214 @@
+{
+  "updated": "2026-12-02",
+  "works": [
+    {
+      "slug": "obra-civil",
+      "title": "Obra Civil",
+      "published": true,
+      "cover": "/media/sala-01/01.jpg",
+      "photos": [
+        {
+          "src": "/media/sala-01/01.jpg",
+          "alt": "Obra Civil · Fotografía 1",
+          "caption": "Obra Civil",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-01/02.jpg",
+          "alt": "Obra Civil · Fotografía 2",
+          "caption": "Obra Civil",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-01/03.jpg",
+          "alt": "Obra Civil · Fotografía 3",
+          "caption": "Obra Civil",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-01/04.jpg",
+          "alt": "Obra Civil · Fotografía 4",
+          "caption": "Obra Civil",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-01/05.jpg",
+          "alt": "Obra Civil · Fotografía 5",
+          "caption": "Obra Civil",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "slug": "torre-avalon",
+      "title": "Torre Avalon",
+      "client": "Dosax",
+      "published": true,
+      "cover": "/media/sala-02/01.jpg",
+      "photos": [
+        {
+          "src": "/media/sala-02/01.jpg",
+          "alt": "Torre Avalon · Fotografía 1",
+          "caption": "Dosax",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-02/02.jpg",
+          "alt": "Torre Avalon · Fotografía 2",
+          "caption": "Dosax",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-02/03.jpg",
+          "alt": "Torre Avalon · Fotografía 3",
+          "caption": "Dosax",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-02/04.jpg",
+          "alt": "Torre Avalon · Fotografía 4",
+          "caption": "Dosax",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-02/05.jpg",
+          "alt": "Torre Avalon · Fotografía 5",
+          "caption": "Dosax",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-02/06.jpg",
+          "alt": "Torre Avalon · Fotografía 6",
+          "caption": "Dosax",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-02/07.jpg",
+          "alt": "Torre Avalon · Fotografía 7",
+          "caption": "Dosax",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "slug": "restauracion",
+      "title": "Restauración",
+      "published": true,
+      "cover": "/media/sala-03/01.jpg",
+      "photos": [
+        {
+          "src": "/media/sala-03/01.jpg",
+          "alt": "Restauración · Fotografía 1",
+          "caption": "Restauración",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-03/02.jpg",
+          "alt": "Restauración · Fotografía 2",
+          "caption": "Restauración",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-03/03.jpg",
+          "alt": "Restauración · Fotografía 3",
+          "caption": "Restauración",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-03/04.jpg",
+          "alt": "Restauración · Fotografía 4",
+          "caption": "Restauración",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "slug": "desarrollo-de-proyectos",
+      "title": "Desarrollo de proyectos",
+      "published": true,
+      "cover": "/media/sala-04/01.jpg",
+      "photos": [
+        {
+          "src": "/media/sala-04/01.jpg",
+          "alt": "Desarrollo de proyectos · Fotografía 1",
+          "caption": "Desarrollo de proyectos",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-04/02.jpg",
+          "alt": "Desarrollo de proyectos · Fotografía 2",
+          "caption": "Desarrollo de proyectos",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-04/03.jpg",
+          "alt": "Desarrollo de proyectos · Fotografía 3",
+          "caption": "Desarrollo de proyectos",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-04/04.jpg",
+          "alt": "Desarrollo de proyectos · Fotografía 4",
+          "caption": "Desarrollo de proyectos",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "slug": "mep",
+      "title": "MEP",
+      "published": true,
+      "cover": "/media/sala-05/01.jpg",
+      "photos": [
+        {
+          "src": "/media/sala-05/01.jpg",
+          "alt": "MEP · Fotografía 1",
+          "caption": "MEP",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-05/02.jpg",
+          "alt": "MEP · Fotografía 2",
+          "caption": "MEP",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-05/03.jpg",
+          "alt": "MEP · Fotografía 3",
+          "caption": "MEP",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-05/04.jpg",
+          "alt": "MEP · Fotografía 4",
+          "caption": "MEP",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-05/05.jpg",
+          "alt": "MEP · Fotografía 5",
+          "caption": "MEP",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-05/06.jpg",
+          "alt": "MEP · Fotografía 6",
+          "caption": "MEP",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-05/07.jpg",
+          "alt": "MEP · Fotografía 7",
+          "caption": "MEP",
+          "approved": true
+        },
+        {
+          "src": "/media/sala-05/08.jpg",
+          "alt": "MEP · Fotografía 8",
+          "caption": "MEP",
+          "approved": true
+        }
+      ]
+    }
+  ]
+}

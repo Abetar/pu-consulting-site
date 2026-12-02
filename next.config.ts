@@ -1,7 +1,3 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
-};
-
+import type { NextConfig } from 'next';
+const nextConfig: NextConfig = { devIndicators: false, images: { localPatterns: [{ pathname: '/pu-consulting-logo-nobg.png' }, { pathname: '/media/**' }] }, async redirects() { return [{ source: '/index.html', destination: '/', permanent: true }, { source: '/obra.html', destination: '/obras', permanent: true }, { source: '/servicios', destination: '/trayectoria', permanent: true }, { source: '/nosotros', destination: '/trayectoria', permanent: true }, { source: '/por-que-pu', destination: '/criterio', permanent: true }, { source: '/proyectos', destination: '/obras', permanent: true }]; } };
 export default nextConfig;

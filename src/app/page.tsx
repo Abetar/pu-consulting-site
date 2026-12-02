@@ -1,17 +1,4 @@
-import type { Metadata } from 'next';
-import HomePage from './components/HomePage';
-export const metadata: Metadata = {
-    title: "Inicio | PU Consulting",
-    description: "Consultoría técnica especializada en proyectos de construcción. Optimizamos tus decisiones técnicas, financieras y operativas.",
-    openGraph: {
-        title: "Inicio | PU Consulting",
-        description: "Soluciones estratégicas para desarrolladoras, constructoras y gerencias.",
-        url: "https://www.puconsulting.mx",
-        siteName: "PU Consulting",
-        locale: "es_MX",
-        type: "website"
-    }
-};
-export default function Page() {
-    return <HomePage />;
-}
+import Link from 'next/link';
+import { WorkIndex } from './components/Archive';
+export const metadata = { alternates: { canonical: '/' } };
+export default function Home() { return <><section className="author-hero wrap"><div className="hero-kicker mono"><span>Archivo de obra</span><span>Ingeniería de fachadas<br />y ventanería</span></div><h1>Ulises<br /><em>Gómez</em></h1><div className="author-meta"><p>Director General<br />de PU Consulting</p><p>Obra, trayectoria<br />y criterio técnico.</p><span className="mono">Monterrey, N.L.</span></div></section><section className="wrap section" aria-labelledby="obras-title"><div className="section-heading"><p className="mono eyebrow">Colección</p><h2 id="obras-title">Obras</h2><Link className="text-link" href="/obras">Índice de obras</Link></div><WorkIndex /></section><section className="wrap section editorial-split"><p className="mono eyebrow">Trayectoria</p><div><h2>Del trabajo en obra<br />a la dirección técnica.</h2><p className="lede">Desde 2019, PU Consulting es mi despacho propio.</p><p className="body-copy">Mi trayectoria parte del trabajo en obra y pasa por la ingeniería de fachadas y ventanería. El legado de mi padre está en los cursos, las soluciones y el criterio heredado.</p><Link className="text-link" href="/trayectoria">Leer trayectoria</Link></div></section><section className="criterion-band"><div className="wrap section editorial-split"><p className="mono eyebrow">Criterio</p><div><h2>Ingeniería antes<br />de construir.</h2><div className="topic-list"><p>Estructura, cancelería y fabricación.</p><p>Ingeniería de valor.</p><p>Documentación del proyecto.</p><p>Metodología PU 5X.</p></div><Link className="text-link" href="/criterio">Leer criterio</Link></div></div></section><section className="wrap section contact-strip"><p className="mono eyebrow">Correspondencia</p><a className="email" href="mailto:ug.puconsulting@gmail.com">ug.puconsulting@gmail.com</a></section></>; }

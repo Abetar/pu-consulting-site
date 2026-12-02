@@ -1,3 +1,2 @@
-import { PageIntro, ProjectGrid, CallToAction } from '../components/SiteSections';
-export const metadata = { title: 'Proyectos | PU Consulting', description: 'Fotografías de obra civil, remodelaciones, restauración, desarrollo de proyectos e instalaciones MEP.' };
-export default function Page() { return <><PageIntro label="Experiencia" title={<>El criterio se forma<br /><em>cerca de la obra.</em></>} text="Explora nuestra galería de obra civil, remodelaciones, restauración, desarrollo de proyectos e instalaciones. Cada imagen acerca la experiencia al detalle."/><section className="shell page-content"><ProjectGrid /></section><CallToAction /></>; }
+import { redirect } from 'next/navigation';
+export default function Legacy() { redirect('/obras'); }
